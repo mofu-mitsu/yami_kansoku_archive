@@ -567,7 +567,7 @@ const characters = [
     },
     {
         id: "kaori", name: "かおり", fullname: "路熊 花音莉（ろくま かおり）", gender: "Female", group: "依存・演技",
-        type_title: "期待適応型（いい子疲弊）", tags:["ENFJ", "EIE", "4w3", "優等生"],
+        type_title: "期待適応型（いい子疲弊）", tags:["ENFP", "EIE", "4w3", "優等生"],
         quote: "大丈夫、私なら平気だから。（期待に応えなきゃ…）",
         desc: "明るく自由に見えて、人一倍思慮深い。「いい子でいなきゃ」という期待に揺れ、自分の価値観を必死に守り抜く。",
         image: "kaori.png",
