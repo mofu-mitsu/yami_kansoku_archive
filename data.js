@@ -102,7 +102,7 @@ const characters = [
     },
     {
         id: "yae", name: "やえ", fullname: "藍河 八重 （あいかわ やえ）", gender: "Female", group: "理想・内省",
-        type_title: "構成要素分解型（朴念仁）", tags:["INTP", "LII", "5w6", "自己迷子"],
+        type_title: "構成要素分解型（朴念仁）", tags:["INTJ", "LII", "5w6", "自己迷子"],
         quote: "私って、何で構成されてるんだろう…？",
         desc: "感じる前に考えてしまうタイプ。「自分」という存在が何で出来ているのか分からず、他者の視線を理解しつつも迎合しない。",
         image: "yae.png",
